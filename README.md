@@ -4,10 +4,10 @@
 
 **Definition (quoted from the paper's LaTeX, eq. (2.1)).**
 
-$$\mathcal T_d=\{T+N:T,N\in\mathrm M_d(\mathbb F_2),\ T^3=T,\ N^2=0\}.$$
+$$\mathcal T_d=\lbrace T+N:T,N\in\mathrm M_d(\mathbb F_2),\ T^3=T,\ N^2=0 \rbrace .$$
 
 **What the paper proves.**
-- $\mathrm M_d(\mathbb F_2)=\mathcal T_d$ for $d\in\{1,2,4,5\}$.
+- $\mathrm M_d(\mathbb F_2)=\mathcal T_d$ for $d\in\lbrace 1,2,4,5 \rbrace$.
 - $\mathrm M_d(\mathbb F_2)\neq\mathcal T_d$ whenever $3\mid d$. The obstruction is $C^{\oplus r}$, with $C$ the companion matrix of $p(x)=x^3+x^2+1$.
 - The authors note that this obstruction needs $p(A)=0$, which "cannot hold over $\mathbb F_2$ when $3\nmid d$".
 
@@ -42,7 +42,7 @@ So $d=7$, the smallest case of Problem 4.10, is **not** one of the orders with e
 
 $C$ has ones on the subdiagonal and last column $(1,0,1)^{\mathsf T}$, the coefficients of $x^3+x^2+1$ from low to high. This is the paper's convention.
 
-$$C=\begin{pmatrix}0&0&1\\1&0&0\\0&1&1\end{pmatrix},\qquad A_\varepsilon = C\oplus C\oplus[\varepsilon]\in \mathrm M_7(\mathbb F_2),\ \varepsilon\in\{0,1\}.$$
+$$C=\begin{pmatrix}0&0&1\\1&0&0\\0&1&1\end{pmatrix},\qquad A_\varepsilon = C\oplus C\oplus[\varepsilon]\in \mathrm M_7(\mathbb F_2),\ \varepsilon\in\lbrace 0,1 \rbrace .$$
 
 The files are [`cert/d7_CC0.matrix.txt`](cert/d7_CC0.matrix.txt) and [`cert/d7_CC1.matrix.txt`](cert/d7_CC1.matrix.txt).
 
