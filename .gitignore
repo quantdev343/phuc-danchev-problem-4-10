@@ -1,0 +1,5 @@
+__pycache__/
+regen/
+cert/*.cadical153.drat
+!cert/d3_C.cadical153.drat
+!cert/d3_Cpaper.cadical153.drat

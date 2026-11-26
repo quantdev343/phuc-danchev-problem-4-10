@@ -1,0 +1,20 @@
+d3_C vars 99 clauses 423 UNSAT 0.0s
+   proof lines 122
+c disconnecting from '<py_fobj>'
+c after writing 456 bytes 0.0 MB
+d3_Cpaper vars 99 clauses 423 UNSAT 0.0s
+   proof lines 124
+c disconnecting from '<py_fobj>'
+c after writing 480 bytes 0.0 MB
+d6_CC vars 900 clauses 3960 UNSAT 1.4s
+   proof lines 78539
+c disconnecting from '<py_fobj>'
+c after writing 1482191 bytes 1.4 MB
+d7_CC0 vars 1421 clauses 6419 UNSAT 13.8s
+   proof lines 560877
+c disconnecting from '<py_fobj>'
+c after writing 11886396 bytes 11.3 MB
+d7_CC1 vars 1421 clauses 6419 UNSAT 13.9s
+   proof lines 518178
+c disconnecting from '<py_fobj>'
+c after writing 11685861 bytes 11.1 MB

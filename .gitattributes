@@ -1,0 +1,3 @@
+# keep certificates byte-exact (LF) so sha256.txt stays valid
+cert/** -text
+*.gz binary

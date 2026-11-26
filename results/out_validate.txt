@@ -1,0 +1,2 @@
+d=3 brute force: #tripotent 163 #sq0 22 #members 488 of 512 mismatches 0
+d=7 random valid pairs accepted: 300 /300; perturbed pairs judged correctly: 300 /300

@@ -1,0 +1,2 @@
+C(+)[0] in M_4: #decompositions=7, #with N e N = 0: 0
+C(+)[1] in M_4: #decompositions=7, #with N e N = 0: 0

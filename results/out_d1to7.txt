@@ -1,0 +1,11 @@
+d=1: classes=2 distinct_invariants=2 genfun=2 fails=0 time=0.0s
+d=2: classes=6 distinct_invariants=6 genfun=6 fails=0 time=0.0s
+d=3: classes=14 distinct_invariants=14 genfun=14 fails=1 time=0.0s
+   FAIL: [x^3+x^2+1]
+d=4: classes=34 distinct_invariants=34 genfun=34 fails=0 time=0.1s
+d=5: classes=74 distinct_invariants=74 genfun=74 fails=0 time=0.7s
+d=6: classes=166 distinct_invariants=166 genfun=166 fails=1 time=6.1s
+   FAIL: [x^3+x^2+1] (+) [x^3+x^2+1]
+d=7: classes=350 distinct_invariants=350 genfun=350 fails=2 time=99.7s
+   FAIL: [x+1] (+) [x^3+x^2+1] (+) [x^3+x^2+1]
+   FAIL: [x] (+) [x^3+x^2+1] (+) [x^3+x^2+1]
